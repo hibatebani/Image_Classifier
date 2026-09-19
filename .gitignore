@@ -1,0 +1,32 @@
+# --- Environnement virtuel (uv) ---
+.venv/
+
+# --- Caches Python & Bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Fichiers Streamlit ---
+.streamlit/secrets.toml
+
+# --- Données & Modèles locaux ---
+# Ignorer les images de test lourdes ou temporaires
+*.jpg
+*.jpeg
+*.png
+# Si vous sauvegardez des modèles TensorFlow localement
+*.h5
+*.keras
+*.pb
+assets/
+
+# --- Caches d'IDE & Systèmes ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+notes.txt
